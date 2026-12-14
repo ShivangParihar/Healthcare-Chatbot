@@ -17,6 +17,9 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     openai_api_key: str = ''
+    groq_api_key: str = ''
+    groq_chat_model: str = 'openai/gpt-oss-120b'
+    groq_vision_model: str = 'qwen/qwen3.8-27b'
     pinecone_api_key: str = ''
     tavily_api_key: str = ''
     pinecone_index: str = 'medical-agent-384'
